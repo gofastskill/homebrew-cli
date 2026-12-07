@@ -4,25 +4,25 @@
 class Fastskill < Formula
   desc "Skill package manager and operational toolkit"
   homepage "https://gofastskill.com"
-  version "0.9.281"
+  version "0.9.282"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://get.gofastskill.com/fastskill/v/0.9.281/fastskill-aarch64-apple-darwin.tar.gz"
-      sha256 "cc7c19863f3d8bf62d110135ff1448e5458d176c55699be12d5e48979e17c905"
+      url "https://get.gofastskill.com/fastskill/v/0.9.282/fastskill-aarch64-apple-darwin.tar.gz"
+      sha256 "ad019fc743b614949aabbd24240d75be5e04b8e71f66220ae854bb06e0672263"
     end
 
     on_intel do
-      url "https://get.gofastskill.com/fastskill/v/0.9.281/fastskill-x86_64-apple-darwin.tar.gz"
-      sha256 "050605706725496d7c3029b446c4e7d606d6193b78491f296599453526762c83"
+      url "https://get.gofastskill.com/fastskill/v/0.9.282/fastskill-x86_64-apple-darwin.tar.gz"
+      sha256 "98985cca581c6329cd7f182bef5f86d575a2fa4b947aa97512464b9bc92b6ef2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://get.gofastskill.com/fastskill/v/0.9.281/fastskill-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b14fd54bacb93e5e6b4369feaf2b12c2666f0b45d753fa31499f2eed6b87c762"
+      url "https://get.gofastskill.com/fastskill/v/0.9.282/fastskill-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "45c556796dee1b2ff6d2207c8072dd3b3158c8d5c5fe9255638cbb0b36994e15"
     end
 
     on_intel do
@@ -35,11 +35,11 @@ class Fastskill < Formula
       end
 
       if glibc_version >= 2.38
-        url "https://get.gofastskill.com/fastskill/v/0.9.281/fastskill-x86_64-unknown-linux-gnu.tar.gz"
-        sha256 "06822c338da8d060c3f745469eb1e948abafdfaf510fc648ad3ca640f08440f9"
+        url "https://get.gofastskill.com/fastskill/v/0.9.282/fastskill-x86_64-unknown-linux-gnu.tar.gz"
+        sha256 "a1335e768215c2fdea39e821dcb1bb39d460b2c1ad94a59dbbb5816b5da2fece"
       else
-        url "https://get.gofastskill.com/fastskill/v/0.9.281/fastskill-x86_64-unknown-linux-musl.tar.gz"
-        sha256 "30c0dcd565216235cfcbde630ea89270625e6ad77c28931b1a2557acfbe746c5"
+        url "https://get.gofastskill.com/fastskill/v/0.9.282/fastskill-x86_64-unknown-linux-musl.tar.gz"
+        sha256 "66a726729eee09585d77b83145036301a6b0f0e4dfb97e2d1572cab8d653c39a"
       end
     end
   end
